@@ -8,3 +8,11 @@ An application that references events related to tech communities: Espacesis,GDG
 ### Principle
 The general principle is to use a basic **3 tiers architecture** respecting the unidirectional **_Dependency Rule_.** This rule specifies that each circle can depend only on the nearest inward circle.
 The `domain`module shouldn't now about any other module, `data`depends only on `domain` module and `app` depends on both `domain` and `data`, it uses **usecase** classes from viewmodels or presenters to perform actions.
+
+## Database structure
+
+Todo
+
+## Usecases
+
+Todo
