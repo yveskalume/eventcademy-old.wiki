@@ -7,7 +7,7 @@
 
 - Fork the repo on your github
 - Clone your forked repo
-- Add or choose an "Issue" to [https://github.com/YvesKalume/eventcademy/issues](https://github.com/YvesKalume/eventcademy/issues)
+- Add or choose an "Issue" to [https://github.com/YvesKalume/eventcademy/issues](https://github.com/YvesKalume/eventcademy/issues). you can also check the project's [to-do list](https://github.com/YvesKalume/eventcademy/projects/1)
 - Do not modify a feature or function that is not related to your problem.
 - Make your changes
 - Make a commit
