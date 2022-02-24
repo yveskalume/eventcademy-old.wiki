@@ -1,5 +1,3 @@
-An application that references events related to tech communities: Espacesis, GDG, WTM,DSC,MLSA,etc.
-
 ## Installation
 
 - create a file key.properties add to it the content of key.properties.example
