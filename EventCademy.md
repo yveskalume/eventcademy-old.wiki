@@ -12,10 +12,15 @@ The `domain`module shouldn't now about any other module, `data`depends only on `
 ## Database collections
 
 ### users
-- **entity** : `User`
+- **entity** : `User` <br>
 contains all users, each document uid is related to the user's uid in firebase auth.
 
-Todo
+### events
+- **entity** : `Event` <br>
+contains all events.
+- **subcollections** : <br>
+`attendees` : contains all users who's attending to an event
+`comments` : contains all event comments
 
 ## Usecases
 
