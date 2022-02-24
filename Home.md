@@ -19,9 +19,8 @@ contains all users, each document uid is related to the user's uid in firebase a
 - **entity** : `Event` <br>
 contains all events.
 - **subcollections** : <br>
-`attendees` : contains all users who's attending to an event
-`comments` : contains all event comments
+`attendees` : contains all users who's attending to an event <br>
+`comments` : contains all event comments.
 
 ## Usecases
-
-Todo
+each usecase is represented by a class in the `domain` module.
