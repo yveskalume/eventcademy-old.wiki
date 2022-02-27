@@ -1,7 +1,7 @@
 ## Installation
 
-- create a file key.properties add to it the content of key.properties.example
-- Create a Firebase project (https://console.firebase.google.com/) and import the google-service.json file into your project as described in the official documentation.
+- add required data such as **google_cloud_server_client_id** to `secrets.defaults.properties` file (you can also create `secrets.properties` which shouldn't be versioned)
+- Create a Firebase project (https://console.firebase.google.com/) and import the `google-service.json` file into your project as described in the official documentation.
 
 ## Contribute
 
