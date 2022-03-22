@@ -6,6 +6,9 @@ An application that references events related to tech communities: Espacesis,GDG
 -   **`data` —** contains concrete implementations of repositories and other data sources like databases or network, split into corresponding packages.
 -   **`buildSrc` —** contains all the objects with Gradle Kotlin DSL that allow to manage dependencies, plugins and other information of the application in order to avoid redundancy in the `build.gradle.kts` files.
 ### Principle
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBhjISUrL5-tNdnfmH3qvUXvYYhjaVU265cg&usqp=CAU)
+
 The general principle is to use a basic **3 tiers architecture** respecting the unidirectional **_Dependency Rule_.** This rule specifies that each circle can depend only on the nearest inward circle.
 The `domain`module shouldn't now about any other module, `data`depends only on `domain` module and `app` depends on both `domain` and `data`, it uses **usecase** classes from viewmodels or presenters to perform actions.
 
